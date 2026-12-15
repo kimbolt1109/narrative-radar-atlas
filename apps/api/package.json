@@ -1,0 +1,17 @@
+{
+  "name": "@narrative-radar/api",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@narrative-radar/core": "workspace:*",
+    "@solana/spl-token": "^0.4.13",
+    "@solana/web3.js": "^1.98.0",
+    "express": "^5.1.0"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.build.json && tsc-alias -p tsconfig.build.json",
+    "test": "vitest run",
+    "lint": "eslint . && tsc --noEmit"
+  }
+}

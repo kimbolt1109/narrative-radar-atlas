@@ -1,0 +1,36 @@
+[
+  {
+    "id": "depin",
+    "name": "DePIN",
+    "market_cap": 6304214534.876947,
+    "volume_24h": 326375069.097999
+  },
+  {
+    "id": "artificial-intelligence",
+    "name": "Artificial Intelligence (AI)",
+    "market_cap": 15125072189.781631,
+    "volume_24h": 1332764155.9578753,
+    "market_cap_change_24h": -1.6206246831619382
+  },
+  {
+    "id": "real-world-assets-rwa",
+    "name": "Real World Assets (RWA)",
+    "market_cap": 68719317571.65338,
+    "volume_24h": 2288640046.321356,
+    "market_cap_change_24h": 1.2087956327982425
+  },
+  {
+    "id": "gaming",
+    "name": "Gaming (GameFi)",
+    "market_cap": 2455797011.32725,
+    "volume_24h": 350549679.23341244,
+    "market_cap_change_24h": 1.328486195702703
+  },
+  {
+    "id": "solana-meme-coins",
+    "name": "Solana Meme",
+    "market_cap": 1640996170.5769258,
+    "volume_24h": 300674722.04020923,
+    "market_cap_change_24h": -0.4957035755350956
+  }
+]
